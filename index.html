@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>rnext-assignment-1</title>
+    <!-- Google Fonts: Geist Sans & Geist Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Geist+Mono:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <style type="text/tailwindcss">
+      @theme {
+        --font-sans: "Geist", sans-serif;
+        --font-mono: "Geist Mono", monospace;
+
+        --color-geist-background: #000000;
+        --color-geist-surface: #0a0a0a;
+        --color-geist-card: #111111;
+        --color-geist-border: #222222;
+        --color-geist-border-subtle: #1a1a1a;
+        --color-geist-border-hover: #333333;
+        --color-geist-foreground: #ededed;
+        --color-geist-muted: #888888;
+        --color-geist-accent: #0070f3;
+        --color-geist-cyan: #50e3c2;
+        --color-geist-purple: #7928ca;
+        --color-geist-pink: #ff0080;
+      }
+
+      /* Vercel-style custom scrollbar */
+      ::-webkit-scrollbar {
+        width: 6px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #000000;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #222222;
+        border-radius: 3px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #333333;
+      }
+
+      /* Vercel Grid Background with Crosshairs */
+      .vercel-grid {
+        background-size: 40px 40px;
+        background-image:
+          linear-gradient(
+            to right,
+            rgba(255, 255, 255, 0.05) 1px,
+            transparent 1px
+          ),
+          linear-gradient(
+            to bottom,
+            rgba(255, 255, 255, 0.05) 1px,
+            transparent 1px
+          );
+      }
+
+      /* Vercel Conic Ambient Glow */
+      .vercel-glow {
+        background: radial-gradient(
+          circle 400px at 50% 0%,
+          rgba(120, 119, 198, 0.12),
+          transparent 70%
+        );
+      }
+    </style>
+  </head>
+  <body
+    class="bg-black text-[#ededed] font-sans antialiased selection:bg-white selection:text-black overflow-x-hidden"
+  >
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
