@@ -17,7 +17,7 @@ CSS](https://img.shields.io/badge/Tailwind_CSS-3%2B-06B6D4?logo=tailwindcss&logo
 - [Project Overview](#-project-overview)
 - [Mind Map](#-mind-map)
 - [Folder Structure](#-folder-structure)
-- [Demo](#-live-demo)
+- [Live Demo](#-live-demo)
 - [Features](#-features)
 - [Tech Stack](#-tech-stack)
 - [Installation](#-installation)
@@ -29,7 +29,7 @@ CSS](https://img.shields.io/badge/Tailwind_CSS-3%2B-06B6D4?logo=tailwindcss&logo
 
 ---
 
-## 🧭 Project Overview
+## Project Overview
 
 **NexusFlow** is a modern SaaS-style frontend project. The project demonstrates how a static landing-page design can be organized into reusable React components with centralized data.
 
@@ -50,7 +50,7 @@ rendered with React's `.map()` method.
 
 ---
 
-## 🧠 Mind Map
+## Mind Map
 
 ```text
 NexusFlow
@@ -100,7 +100,7 @@ NexusFlow
 
 ---
 
-## 📁 Folder Structure
+## Folder Structure
 
 Recommended project structure:
 
@@ -172,9 +172,9 @@ instead of:
 
 ---
 
-## 🖥️ Live Demo
+## Live Demo
 
-Add the deployed project URL here:
+Project's URL here:
 
 ```text
 https://rnext-assignment-1-jalal.vercel.app/
@@ -182,9 +182,9 @@ https://rnext-assignment-1-jalal.vercel.app/
 
 ---
 
-## ✨ Features
+## Features
 
-### 🎨 Modern UI
+### Modern UI
 
 - Dark SaaS-style interface
 - Responsive layout
@@ -192,7 +192,7 @@ https://rnext-assignment-1-jalal.vercel.app/
 - Clean typography and spacing
 - Responsive grids for cards and content
 
-### 🧩 Reusable React Components
+### Reusable React Components
 
 Repeated UI is extracted into reusable components.
 
@@ -206,7 +206,7 @@ PricingCard
 
 Each component receives its content through props.
 
-### 📦 Centralized Data
+### Centralized Data
 
 Repeated content is maintained in:
 
@@ -214,7 +214,7 @@ Repeated content is maintained in:
 src/data.js
 ```
 
-### 🔄 Data-Driven Rendering
+### Data-Driven Rendering
 
 Repeated components are rendered with `.map()`:
 
@@ -227,7 +227,7 @@ Repeated components are rendered with `.map()`:
 This makes it easy to add, remove, or modify items without duplicating
 JSX.
 
-### 📱 Responsive Design
+### Responsive Design
 
 The interface adapts to:
 
@@ -239,22 +239,20 @@ using Tailwind CSS responsive utilities.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-Technology Purpose
+Technology Purpose:
 
----
-
-React.js UI component architecture
-JavaScript ES6+ Application logic
-Tailwind CSS Styling and responsive layout
-Vite Development server and build tooling
-HTML5 Page structure
-SVG Icons, logos, and avatars
+- React.js UI component architecture
+- JavaScript ES6+ Application logic
+- Tailwind CSS Styling and responsive layout
+- Vite Development server and build tooling
+- HTML5 Page structure
+- SVG Icons, logos, and avatars
 
 ---
 
-## 🚀 Installation
+## Installation
 
 ### 1. Clone the repository
 
@@ -288,7 +286,7 @@ http://localhost:5173/
 
 ---
 
-## 🏗️ Project Architecture
+## Project Architecture
 
 The project uses a simple separation between **data**, **section
 components**, and **reusable UI components**.
@@ -315,7 +313,7 @@ components**, and **reusable UI components**.
 
 ---
 
-## 🤝 Contribution
+## Contribution
 
 Contributions are welcome.
 
@@ -373,7 +371,7 @@ Describe:
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the **MIT License**.
 
@@ -384,7 +382,7 @@ Add the complete license text to a `LICENSE` file in the repository.
 
 ---
 
-## 🙏 Credits / References
+## Credits / References
 
 ### Technologies
 
@@ -405,7 +403,7 @@ asset provider and license information.
 
 ---
 
-## 👨‍💻 Development Notes
+## Development Notes
 
 This project is structured as a learning-friendly React implementation
 of a modern SaaS landing page.
