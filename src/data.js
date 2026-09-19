@@ -220,7 +220,7 @@ export const PricingPlans = [
     id: 1,
     name: "Hobby",
     description: "For individual builders and personal projects",
-    monthlyPrice: "$0",
+    price: "$0",
     priceSuffix: "/ month",
     features: [
       "Up to 3 Projects",
@@ -236,7 +236,7 @@ export const PricingPlans = [
     id: 2,
     name: "Pro",
     description: "For fast-moving engineering teams and scaleups",
-    monthlyPrice: "$20",
+    price: "$20",
     priceSuffix: "/ user / month",
     features: [
       "Unlimited Projects & Sprints",
@@ -253,7 +253,7 @@ export const PricingPlans = [
     id: 3,
     name: "Enterprise",
     description: "For mission-critical compliance & security",
-    monthlyPrice: "Custom",
+    price: "Custom",
     priceSuffix: "",
     features: [
       "Dedicated SAML SSO & SCIM",
