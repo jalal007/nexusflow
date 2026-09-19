@@ -24,13 +24,7 @@ export const Customers = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {testimonial.map((testimonial) => (
-              <CustomerCard
-                key={testimonial.id}
-                quote={testimonial.quote}
-                avatar={testimonial.avatar}
-                name={testimonial.name}
-                role={testimonial.role}
-              />
+              <CustomerCard key={testimonial.id} {...testimonial} />
             ))}
           </div>
         </div>
