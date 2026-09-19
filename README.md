@@ -17,7 +17,7 @@ CSS](https://img.shields.io/badge/Tailwind_CSS-3%2B-06B6D4?logo=tailwindcss&logo
 - [Project Overview](#-project-overview)
 - [Mind Map](#-mind-map)
 - [Folder Structure](#-folder-structure)
-- [Demo / Screenshot](#-demo--screenshot)
+- [Demo](#-live-demo)
 - [Features](#-features)
 - [Tech Stack](#-tech-stack)
 - [Installation](#-installation)
@@ -172,9 +172,7 @@ instead of:
 
 ---
 
-## 🖥️ Demo / Screenshot
-
-### Live Demo
+## 🖥️ Live Demo
 
 Add the deployed project URL here:
 
@@ -214,19 +212,6 @@ Repeated content is maintained in:
 
 ```text
 src/data.js
-```
-
-For example:
-
-```js
-export const Features = [
-  {
-    id: 1,
-    category: "AUTOMATIONS",
-    title: "AI-Driven Sprints",
-    description: "...",
-  },
-];
 ```
 
 ### 🔄 Data-Driven Rendering
@@ -299,12 +284,6 @@ Vite will provide a local development URL, typically:
 
 ```text
 http://localhost:5173/
-```
-
-### 5. Create a production build
-
-```bash
-npm run build
 ```
 
 ---
@@ -444,8 +423,3 @@ The main React concepts demonstrated include:
 - Accessibility attributes
 - Tailwind CSS responsive utilities
 - Centralized application data
-
-The primary architectural principle is:
-
-> **Keep reusable content in data, keep UI in components, and connect
-> them through props.**
