@@ -1,4 +1,4 @@
-import { Menu } from "../data";
+import { Menu as menu } from "../data";
 import { Navbar } from "./Navbar";
 
 export const Header = () => {
@@ -73,7 +73,7 @@ export const Header = () => {
           id="mobile-menu"
           className="hidden md:hidden border-b border-neutral-800 bg-black/95 px-4 pt-3 pb-6 space-y-3 font-sans text-sm"
         >
-          {Menu.map((item) => (
+          {menu.map((item) => (
             <a
               href={item.link}
               className="block px-3 py-2 rounded-md text-neutral-300 hover:bg-neutral-900 hover:text-white"

@@ -1,4 +1,4 @@
-import { Brand } from "../data";
+import { Brand as brand } from "../data";
 
 export const Brands = () => {
   return (
@@ -9,7 +9,7 @@ export const Brands = () => {
             POWERS THE WORLD'S BEST ENGINEERING TEAMS
           </p>
           <div className="mt-8 grid grid-cols-2 md:grid-cols-6 gap-8 items-center justify-items-center opacity-60 hover:opacity-100 transition-opacity">
-            {Brand.map((brand) => (
+            {brand.map((brand) => (
               <img
                 key={brand.id}
                 src={brand.imgUrl}

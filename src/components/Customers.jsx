@@ -1,3 +1,6 @@
+import { Testimonials as testimonial } from "../data";
+import { CustomerCard } from "./CustomerCard";
+
 export const Customers = () => {
   return (
     <>
@@ -20,73 +23,15 @@ export const Customers = () => {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="p-6 rounded-xl border border-neutral-800 bg-[#0a0a0a] flex flex-col justify-between space-y-6">
-              <p className="text-sm text-neutral-300 leading-relaxed">
-                "NexusFlow transformed our sprint cycles. The automatic PR
-                summaries and real-time canvas eliminated 40% of our daily sync
-                overhead."
-              </p>
-              <div className="flex items-center gap-3 pt-4 border-t border-neutral-900">
-                <img
-                  src="assets/images/avatar-1.svg"
-                  alt="Sarah Chen"
-                  className="w-8 h-8 rounded-full border border-neutral-800"
-                />
-                <div>
-                  <div className="text-xs font-semibold text-white">
-                    Sarah Chen
-                  </div>
-                  <div className="text-[11px] font-mono text-neutral-500">
-                    VP Eng @ CloudNova
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div className="p-6 rounded-xl border border-neutral-800 bg-[#0a0a0a] flex flex-col justify-between space-y-6">
-              <p className="text-sm text-neutral-300 leading-relaxed">
-                "We migrated 60+ engineers from fragmented legacy tools to
-                NexusFlow in one afternoon. The developer experience is
-                world-class."
-              </p>
-              <div className="flex items-center gap-3 pt-4 border-t border-neutral-900">
-                <img
-                  src="assets/images/avatar-2.svg"
-                  alt="Marcus Vance"
-                  className="w-8 h-8 rounded-full border border-neutral-800"
-                />
-                <div>
-                  <div className="text-xs font-semibold text-white">
-                    Marcus Vance
-                  </div>
-                  <div className="text-[11px] font-mono text-neutral-500">
-                    CTO @ HyperScale
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div className="p-6 rounded-xl border border-neutral-800 bg-[#0a0a0a] flex flex-col justify-between space-y-6">
-              <p className="text-sm text-neutral-300 leading-relaxed">
-                "The edge preview pipelines and branch triggers feel magical.
-                NexusFlow makes shipping software as fast as thinking about it."
-              </p>
-              <div className="flex items-center gap-3 pt-4 border-t border-neutral-900">
-                <img
-                  src="assets/images/avatar-3.svg"
-                  alt="Elena Rostova"
-                  className="w-8 h-8 rounded-full border border-neutral-800"
-                />
-                <div>
-                  <div className="text-xs font-semibold text-white">
-                    Elena Rostova
-                  </div>
-                  <div className="text-[11px] font-mono text-neutral-500">
-                    Lead Architect @ Pulse
-                  </div>
-                </div>
-              </div>
-            </div>
+            {testimonial.map((testimonial) => (
+              <CustomerCard
+                key={testimonial.id}
+                quote={testimonial.quote}
+                avatar={testimonial.avatar}
+                name={testimonial.name}
+                role={testimonial.role}
+              />
+            ))}
           </div>
         </div>
       </section>
