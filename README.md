@@ -12,29 +12,11 @@ CSS](https://img.shields.io/badge/Tailwind_CSS-3%2B-06B6D4?logo=tailwindcss&logo
 
 ---
 
-## 📌 Table of Contents
-
-- [Project Overview](#-project-overview)
-- [Mind Map](#-mind-map)
-- [Folder Structure](#-folder-structure)
-- [Live Demo](#-live-demo)
-- [Features](#-features)
-- [Tech Stack](#-tech-stack)
-- [Installation](#-installation)
-- [Usage](#-usage)
-- [Project Architecture](#-project-architecture)
-- [Contribution](#-contribution)
-- [License](#-license)
-- [Credits / References](#-credits--references)
-
----
-
 ## Project Overview
 
 **NexusFlow** is a modern SaaS-style frontend project. The project demonstrates how a static landing-page design can be organized into reusable React components with centralized data.
 
 The main sections include:
-
 - Navigation
 - Brand showcase
 - Features
@@ -377,8 +359,6 @@ This project is licensed under the **MIT License**.
 
 You may use, modify, and distribute the project according to the terms
 of the MIT License.
-
-Add the complete license text to a `LICENSE` file in the repository.
 
 ---
 
