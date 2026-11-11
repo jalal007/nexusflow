@@ -156,11 +156,7 @@ instead of:
 
 ## Live Demo
 
-Project's URL here:
-
-```text
-https://rnext-assignment-1-jalal.vercel.app/
-```
+Project's URL here: https://nexusflow-jalal.vercel.app/ 
 
 ---
 
@@ -239,7 +235,7 @@ Technology Purpose:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/jalal007/rnext-assignment-1.git
+git clone https://github.com/jalal007/nexusflow.git
 ```
 
 ### 2. Move into the project directory
