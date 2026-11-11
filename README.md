@@ -87,7 +87,7 @@ NexusFlow
 Recommended project structure:
 
 ```text
-rnext-assignment-1/
+nexusflow/
 ├── public/
 │   └── assets/
 │       ├── icons/
@@ -241,7 +241,7 @@ git clone https://github.com/jalal007/nexusflow.git
 ### 2. Move into the project directory
 
 ```bash
-cd rnext-assignment-1
+cd nexusflow
 ```
 
 ### 3. Install dependencies
@@ -397,3 +397,18 @@ The main React concepts demonstrated include:
 - Accessibility attributes
 - Tailwind CSS responsive utilities
 - Centralized application data
+
+  ---
+
+## Author
+
+**Jalal Ahamad**
+
+Frontend Developer
+
+**Frontend:** React.js · Vue.js · JavaScript · Tailwind CSS
+
+---
+
+⭐ If you like this project, consider giving it a **star** on GitHub.
+
