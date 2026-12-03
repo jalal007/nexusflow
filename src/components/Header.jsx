@@ -18,9 +18,6 @@ export const Header = () => {
               <span className="text-base font-semibold tracking-tight text-white">
                 NexusFlow
               </span>
-              <span className="hidden sm:inline-flex items-center px-2 py-0.5 text-[11px] font-mono font-medium text-neutral-400 bg-neutral-900 border border-neutral-800 rounded-md">
-                v2.4.0
-              </span>
             </a>
 
             <Navbar />

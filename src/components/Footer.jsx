@@ -175,15 +175,8 @@ export const Footer = () => {
             </div>
           </div>
 
-          <div className="mt-12 pt-8 border-t border-neutral-900 flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-[11px] text-neutral-500">
+          <div className="mt-12 pt-8 border-t border-neutral-900 flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-[11px] text-neutral-500 justify-center">
             <div>© 2026 NexusFlow Inc. All rights reserved.</div>
-
-            <div className="flex items-center gap-4">
-              <div className="flex items-center gap-1.5 text-emerald-400">
-                <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-                <span>All systems nominal</span>
-              </div>
-            </div>
           </div>
         </div>
       </footer>
